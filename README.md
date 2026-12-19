@@ -20,6 +20,9 @@ The framework organizes geometric and information-theoretic calculations around 
 | [`datasets/`](./datasets/)     | Dataset specifications and payloads                    |
 | [`docs/`](./docs/)             | Monographs and comparative benchmark audits            |
 
+The standalone [Focospectralics test page](./standalone/entrologicdemo.html)
+is also available as a browser-based zero-retention closure verifier.
+
 ## Quick start
 
 The JavaScript core has no external package dependencies and can be loaded with Node.js:

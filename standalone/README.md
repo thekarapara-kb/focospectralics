@@ -10,6 +10,7 @@ kernel.
 |---|---|
 | `big_bang_asymptote.js` | Evaluates a bounded Kretschmann scalar and a time-dependent Big Bang asymptote using a Planck-time floor. |
 | `zero_mode_super_res.js` | Applies a radial fold kernel to sub-threshold 2D pixel values and computes active/vault totals for image or residual-series inputs. |
+| `entrologicdemo.html` | Browser-based test page for verifying detached coordinate packets and reconstructed output. |
 
 ## Usage
 
